@@ -1,0 +1,12 @@
+{
+  "name": "Registro Campaña",
+  "short_name": "Campaña",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffff99",
+  "theme_color": "#004488",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "registro01/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "registro02/png" }
+  ]
+}
